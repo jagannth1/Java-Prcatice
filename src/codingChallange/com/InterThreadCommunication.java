@@ -1,9 +1,5 @@
 package codingChallange.com;
 
-
-
-
-
 class Resources {
 	int i = 0;
 
